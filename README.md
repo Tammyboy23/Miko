@@ -1,0 +1,2 @@
+# Miko
+A Meetings Recording Software that records meeting sessions and gives a detailed summary of what went down during said meeting it was built to help students lazy around especiallly those who have low attention spans
